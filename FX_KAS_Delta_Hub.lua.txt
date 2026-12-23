@@ -10,7 +10,7 @@ local Workspace = game:GetService('Workspace')
 local TweenService = game:GetService('TweenService')
 
 local LP = Players.LocalPlayer
-local WHITELIST = { 'baosun' }
+local WHITELIST = { 'hunaepc' }
 
 local function IsWhitelisted(plr)
     if not plr then return false end
